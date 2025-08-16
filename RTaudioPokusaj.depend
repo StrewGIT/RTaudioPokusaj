@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1755362344 source:/home/stefi/Documents/codeblocks/RTaudioPokusaj/main.cpp
+	<iostream>
+	<cmath>
+	<thread>
+	<chrono>
+	<vector>
+	"RtAudio.h"
+
+1690893527 /home/stefi/Documents/codeblocks/RTaudioPokusaj/RtAudio.h
+	<string>
+	<vector>
+	<iostream>
+	<functional>
+	<windows.h>
+	<process.h>
+	<stdint.h>
+	<pthread.h>
+	<sys/time.h>
+	<sstream>
+
